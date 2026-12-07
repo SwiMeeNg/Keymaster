@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мастер Ключ — Изготовление ключей и автоключей в Магадане за 5 минут</title>
+  <meta name="description" content="Срочное изготовление дубликатов квартирных, домофонных, сейфовых и автомобильных ключей с чипом в Магадане. Живые отзывы клиентов с 2ГИС и Яндекс Карт.">
+  <!-- Подключение Tailwind CSS и шрифта Inter -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            bgMain: '#0b0d11',
+            bgCard: '#131720',
+            bgCardHover: '#191f2b',
+            borderDark: '#232a38',
+            accent: '#f59e0b',
+            accentHover: '#fbbf24',
+            waColor: '#25d366',
+            tgColor: '#2aabee',
+            twogis: '#19aa1e',
+            yandex: '#fc3f1d',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Базовые настройки и плавная прокрутка */
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      padding-bottom: 0;
+      background-color: #0b0d11;
+      color: #f3f4f6;
+      background-image: 
+        radial-gradient(circle at 15% 10%, rgba(245, 158, 11, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(59, 130, 246, 0.05) 0%, transparent 40%);
+    }
+    /* Кастомизация маркера аккордеона FAQ */
+    details summary::-webkit-details-marker {
+      display: none;
+    }
+    details summary::after {
+      content: "+";
+      font-size: 1.5rem;
+      color: #f59e0b;
+      font-weight: 400;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+    details[open] summary::after {
+      content: "−";
+    }
+    /* Внутренний отступ чёрного подвала на мобильных экранах (<= 600px) под фиксированную панель */
+    @media (max-width: 600px) {
+      .site-footer {
+        padding-bottom: 76px;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased m-0 pb-0 selection:bg-amber-500 selection:text-bgMain">
+
+  <!-- ======================================================================= -->
+  <!-- 1. ЛИПКАЯ ШАПКА (HEADER)                                                -->
+  <!-- ======================================================================= -->
+  <header class="sticky top-0 z-50 bg-[#0b0d11]/85 backdrop-blur-md border-b border-borderDark">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-[72px] flex items-center justify-between gap-4">
+      <!-- Логотип -->
+      <a href="#" class="flex items-center gap-3 text-gray-100 group">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center text-bgMain shrink-0 shadow-[0_4px_16px_rgba(245,158,11,0.25)] group-hover:scale-105 transition-transform">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="7.5" cy="15.5" r="5.5"/>
+            <path d="m21 2-9.6 9.6"/>
+            <path d="m15.5 7.5 3 3L22 7l-3-3"/>
+          </svg>
+        </div>
+        <div>
+          <strong class="block text-base sm:text-lg font-extrabold tracking-tight leading-tight js-shop-name">Мастер Ключ</strong>
+          <span class="block text-xs text-gray-400 js-city">г. Магадан</span>
+        </div>
+      </a>
+
+      <!-- Быстрая навигация на десктопе -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-400">
+        <a href="#services" class="hover:text-amber-400 transition-colors">Услуги и цены</a>
+        <a href="#advantages" class="hover:text-amber-400 transition-colors">Преимущества</a>
+        <a href="#reviews" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+          <span>Отзывы</span>
+          <span class="text-xs font-bold px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-400">4.9 ★</span>
+        </a>
+        <a href="#contacts" class="hover:text-amber-400 transition-colors">Адреса</a>
+      </nav>
+
+      <!-- Контакты в шапке -->
+      <div class="flex items-center gap-4">
+        <div class="text-right">
+          <a href="tel:+79990000000" class="block text-base sm:text-lg font-bold text-gray-100 hover:text-amber-400 transition-colors js-phone-link js-phone-text">
+            +7 (999) 000-00-00
+          </a>
+          <small class="hidden sm:flex items-center justify-end gap-1.5 text-xs text-emerald-400 font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399] inline-block animate-pulse"></span>
+            <span class="js-hours">Ежедневно 10:00 – 20:00</span>
+          </small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ОСНОВНОЙ КОНТЕНТ -->
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 flex-1">
+
+    <!-- ===================================================================== -->
+    <!-- 2. ГЛАВНЫЙ ЭКРАН (HERO) + ИНТЕРАКТИВНЫЙ КАЛЬКУЛЯТОР СТОИМОСТИ         -->
+    <!-- ===================================================================== -->
+    <section class="pt-10 pb-10 md:pt-14 md:pb-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        
+        <!-- Левая колонка -->
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs sm:text-sm font-semibold mb-5">
+            <span>⚡ Срочное изготовление при вас от 3 минут</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-[46px] font-extrabold leading-[1.12] tracking-tight mb-5">
+            Изготовление <span class="text-amber-500">ключей и автоключей</span> в Магадане
+          </h1>
+
+          <p class="text-base sm:text-lg text-gray-400 leading-relaxed mb-7 max-w-xl">
+            Делаем точные дубликаты квартирных, домофонных, сейфовых и автомобильных ключей с чипом. Прошивка брелоков, пультов от ворот и замена батареек с гарантией.
+          </p>
+
+          <!-- 3 кнопки связи -->
+          <div class="flex flex-wrap gap-3 mb-8">
+            <a href="#" target="_blank" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-bold text-sm bg-[#25d366]/15 text-[#4ade80] border border-[#25d366]/35 hover:bg-[#25d366]/25 active:scale-[0.98] transition-all js-wa-link">
+              Написать в WhatsApp
+            </a>
+            <a href="#" target="_blank" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-bold text-sm bg-[#2aabee]/15 text-[#38bdf8] border border-[#2aabee]/35 hover:bg-[#2aabee]/25 active:scale-[0.98] transition-all js-tg-link">
+              Написать в Telegram
+            </a>
+            <a href="tel:+79990000000" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-bold text-sm bg-amber-500 text-bgMain hover:bg-amber-400 shadow-[0_8px_24px_rgba(245,158,11,0.22)] active:scale-[0.98] transition-all js-phone-link">
+              Позвонить
+            </a>
+          </div>
+
+          <!-- 3 счётчика преимуществ -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-borderDark">
+            <div>
+              <strong class="block text-lg sm:text-xl font-extrabold text-gray-100">3–5 мин</strong>
+              <span class="text-xs sm:text-sm text-gray-400">Среднее время</span>
+            </div>
+            <div>
+              <strong class="block text-lg sm:text-xl font-extrabold text-gray-100">99.8%</strong>
+              <span class="text-xs sm:text-sm text-gray-400">Точность нарезки</span>
+            </div>
+            <div>
+              <strong class="block text-lg sm:text-xl font-extrabold text-gray-100">Гарантия</strong>
+              <span class="text-xs sm:text-sm text-gray-400">Бесплатная подгонка</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Правая колонка: Интерактивный калькулятор -->
+        <div class="lg:col-span-5">
+          <div id="calculator" class="bg-bgCard border border-borderDark rounded-2xl p-6 sm:p-7 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
+            <h2 class="text-xl font-extrabold mb-1.5">Быстрый расчёт стоимости</h2>
+            <p class="text-sm text-gray-400 mb-5">Выберите тип ключа, чтобы узнать цену и время</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-4" id="calcOptions">
+              <button type="button" class="calc-opt rounded-xl p-3 text-left border border-amber-500 bg-amber-500/10 transition-all cursor-pointer" data-name="Квартирный ключ" data-price="350" data-time="5 минут">
+                <strong class="block text-sm font-bold text-gray-100 mb-0.5">Квартирный</strong>
+                <span class="block text-xs text-gray-400">350 ₽ · 5 мин</span>
+              </button>
+              <button type="button" class="calc-opt rounded-xl p-3 text-left border border-borderDark bg-bgMain hover:border-amber-500/50 transition-all cursor-pointer" data-name="Домофонный ключ" data-price="250" data-time="1 минута">
+                <strong class="block text-sm font-bold text-gray-100 mb-0.5">Домофонный</strong>
+                <span class="block text-xs text-gray-400">250 ₽ · 1 мин</span>
+              </button>
+              <button type="button" class="calc-opt rounded-xl p-3 text-left border border-borderDark bg-bgMain hover:border-amber-500/50 transition-all cursor-pointer" data-name="Автоключ с чипом" data-price="2500" data-time="20–30 минут">
+                <strong class="block text-sm font-bold text-gray-100 mb-0.5">Автоключ с чипом</strong>
+                <span class="block text-xs text-gray-400">2 500 ₽ · 20–30 мин</span>
+              </button>
+              <button type="button" class="calc-opt rounded-xl p-3 text-left border border-borderDark bg-bgMain hover:border-amber-500/50 transition-all cursor-pointer" data-name="Пульт от ворот" data-price="900" data-time="5 минут">
+                <strong class="block text-sm font-bold text-gray-100 mb-0.5">Пульт от ворот</strong>
+                <span class="block text-xs text-gray-400">900 ₽ · 5 мин</span>
+              </button>
+            </div>
+
+            <!-- Счётчик количества -->
+            <div class="flex items-center justify-between bg-bgMain border border-borderDark rounded-xl px-4 py-2.5 mb-4">
+              <span class="text-sm text-gray-300">Количество штук:</span>
+              <div class="flex items-center gap-3.5">
+                <button type="button" id="qtyMinus" class="w-8 h-8 rounded-lg border border-borderDark bg-bgCard hover:border-amber-500 text-gray-100 font-bold text-lg flex items-center justify-center transition-colors cursor-pointer">−</button>
+                <strong id="qtyVal" class="text-base font-extrabold min-w-[20px] text-center">1</strong>
+                <button type="button" id="qtyPlus" class="w-8 h-8 rounded-lg border border-borderDark bg-bgCard hover:border-amber-500 text-gray-100 font-bold text-lg flex items-center justify-center transition-colors cursor-pointer">+</button>
+              </div>
+            </div>
+
+            <!-- Результат расчёта -->
+            <div class="bg-amber-500/10 border border-dashed border-amber-500/40 rounded-xl p-4 flex items-center justify-between gap-3">
+              <div>
+                <small class="block text-xs text-gray-400 mb-0.5">Ориентировочно (<span id="resTime">5 минут</span>)</small>
+                <strong id="resPrice" class="text-xl sm:text-2xl font-extrabold text-amber-400">от 350 ₽</strong>
+              </div>
+              <a href="#" target="_blank" id="calcOrderBtn" class="inline-flex items-center justify-center px-5 py-3 rounded-xl font-bold text-sm bg-amber-500 text-bgMain hover:bg-amber-400 shadow-[0_6px_18px_rgba(245,158,11,0.22)] active:scale-[0.98] transition-all">
+                Уточнить
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 3. УСЛУГИ И ПОЛНЫЙ ПРАЙС-ЛИСТ (6 КАРТОЧЕК)                            -->
+    <!-- ===================================================================== -->
+    <section id="services" class="py-10 md:py-12 border-t border-borderDark/60">
+      <div class="mb-7">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">Услуги и полный прайс-лист</h2>
+        <p class="text-sm sm:text-base text-gray-400">Честные цены без накруток. Большинство заготовок всегда в наличии в каждой точке.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <!-- Услуга 1 -->
+        <div class="bg-bgCard border border-borderDark hover:border-amber-500/45 hover:bg-bgCardHover hover:-translate-y-0.5 rounded-2xl p-6 flex flex-col justify-between transition-all">
+          <div class="mb-5">
+            <span class="inline-block text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md mb-3">Хит продаж</span>
+            <h3 class="text-lg font-bold mb-2">Автоключи и чипы иммобилайзера</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Изготовление дубликата автоключа, программирование чипа для автозапуска (StarLine, Pandora), замена изношенного корпуса и кнопок.</p>
+          </div>
+          <div>
+            <div class="pt-4 border-t border-borderDark flex items-center justify-between mb-3">
+              <span class="text-xl font-extrabold text-gray-100">от 2 500 ₽</span>
+              <span class="text-xs text-gray-400">⏱ 20–30 мин</span>
+            </div>
+            <a href="#" data-service="Автоключи и чипы иммобилайзера (от 2 500 ₽)" target="_blank" class="js-service-wa inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <span>Уточнить по марке авто в WhatsApp</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Услуга 2 -->
+        <div class="bg-bgCard border border-borderDark hover:border-amber-500/45 hover:bg-bgCardHover hover:-translate-y-0.5 rounded-2xl p-6 flex flex-col justify-between transition-all">
+          <div class="mb-5">
+            <span class="inline-block text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md mb-3">За 5 минут</span>
+            <h3 class="text-lg font-bold mb-2">Квартирные и гаражные ключи</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Английские, перфорированные, сувальдные («бабочки»), финские и крестообразные ключи. Делаем даже по сильно изношенному оригиналу.</p>
+          </div>
+          <div>
+            <div class="pt-4 border-t border-borderDark flex items-center justify-between mb-3">
+              <span class="text-xl font-extrabold text-gray-100">от 350 ₽</span>
+              <span class="text-xs text-gray-400">⏱ 3–7 мин</span>
+            </div>
+            <a href="#" data-service="Квартирные и гаражные ключи (от 350 ₽)" target="_blank" class="js-service-wa inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <span>Отправить фото ключа в WhatsApp</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Услуга 3 -->
+        <div class="bg-bgCard border border-borderDark hover:border-amber-500/45 hover:bg-bgCardHover hover:-translate-y-0.5 rounded-2xl p-6 flex flex-col justify-between transition-all">
+          <div class="mb-5">
+            <span class="inline-block text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md mb-3">Моментально</span>
+            <h3 class="text-lg font-bold mb-2">Домофонные ключи и брелоки</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Копирование контактных таблеток (Dallas, Cyfral, Метаком) и бесконтактных RFID/Mifare брелоков и карт доступа в подъезд или офис.</p>
+          </div>
+          <div>
+            <div class="pt-4 border-t border-borderDark flex items-center justify-between mb-3">
+              <span class="text-xl font-extrabold text-gray-100">от 250 ₽</span>
+              <span class="text-xs text-gray-400">⏱ 1 мин</span>
+            </div>
+            <a href="#" data-service="Домофонные ключи и брелоки (от 250 ₽)" target="_blank" class="js-service-wa inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <span>Заказать копию в WhatsApp</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Услуга 4 -->
+        <div class="bg-bgCard border border-borderDark hover:border-amber-500/45 hover:bg-bgCardHover hover:-translate-y-0.5 rounded-2xl p-6 flex flex-col justify-between transition-all">
+          <div class="mb-5">
+            <span class="inline-block text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md mb-3">Для дома и офиса</span>
+            <h3 class="text-lg font-bold mb-2">Пульты для ворот и шлагбаумов</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Клонирование и программирование брелоков для автоматических ворот, рольставен и шлагбаумов (Came, Nice, DoorHan, Alutech и др.).</p>
+          </div>
+          <div>
+            <div class="pt-4 border-t border-borderDark flex items-center justify-between mb-3">
+              <span class="text-xl font-extrabold text-gray-100">от 900 ₽</span>
+              <span class="text-xs text-gray-400">⏱ 5 мин</span>
+            </div>
+            <a href="#" data-service="Пульты для ворот и шлагбаумов (от 900 ₽)" target="_blank" class="js-service-wa inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <span>Уточнить совместимость в WhatsApp</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Услуга 5 -->
+        <div class="bg-bgCard border border-borderDark hover:border-amber-500/45 hover:bg-bgCardHover hover:-translate-y-0.5 rounded-2xl p-6 flex flex-col justify-between transition-all">
+          <div class="mb-5">
+            <span class="inline-block text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md mb-3">Высокая точность</span>
+            <h3 class="text-lg font-bold mb-2">Сейфовые и почтовые ключи</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Изготовление дубликатов для оружейных, офисных и домашних сейфов, почтовых ящиков, роллет, витрин и навесных замков.</p>
+          </div>
+          <div>
+            <div class="pt-4 border-t border-borderDark flex items-center justify-between mb-3">
+              <span class="text-xl font-extrabold text-gray-100">от 450 ₽</span>
+              <span class="text-xs text-gray-400">⏱ 5–10 мин</span>
+            </div>
+            <a href="#" data-service="Сейфовые и почтовые ключи (от 450 ₽)" target="_blank" class="js-service-wa inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <span>Уточнить наличие в WhatsApp</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Услуга 6 -->
+        <div class="bg-bgCard border border-borderDark hover:border-amber-500/45 hover:bg-bgCardHover hover:-translate-y-0.5 rounded-2xl p-6 flex flex-col justify-between transition-all">
+          <div class="mb-5">
+            <span class="inline-block text-xs font-bold text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md mb-3">Мелкий ремонт</span>
+            <h3 class="text-lg font-bold mb-2">Замена батареек и корпусов</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Замена элементов питания в автоключах, брелоках автосигнализаций, метках иммобилайзера и наручных часах, перепайка микрокнопок.</p>
+          </div>
+          <div>
+            <div class="pt-4 border-t border-borderDark flex items-center justify-between mb-3">
+              <span class="text-xl font-extrabold text-gray-100">от 200 ₽</span>
+              <span class="text-xs text-gray-400">⏱ 3 мин</span>
+            </div>
+            <a href="#" data-service="Замена батареек и корпусов (от 200 ₽)" target="_blank" class="js-service-wa inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:text-emerald-300 transition-colors">
+              <span>Спросить в WhatsApp</span>
+              <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. ПРЕИМУЩЕСТВА (4 КАРТОЧКИ)                                          -->
+    <!-- ===================================================================== -->
+    <section id="advantages" class="py-10 md:py-12 border-t border-borderDark/60">
+      <div class="mb-7">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">Почему обращаются к нам</h2>
+        <p class="text-sm sm:text-base text-gray-400">Работаем на совесть — чтобы ключ открывал замок плавно с первого поворота.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <div class="text-xs font-extrabold text-amber-500 mb-2">01 / ТОЧНОСТЬ</div>
+          <h3 class="text-base font-bold mb-1.5">Профессиональные станки</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Калиброванное оборудование исключает перекосы и заусенцы, которые портят личинку замка.</p>
+        </div>
+
+        <div class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <div class="text-xs font-extrabold text-amber-500 mb-2">02 / КАЧЕСТВО</div>
+          <h3 class="text-base font-bold mb-1.5">Прочные заготовки</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Используем износостойкие сплавы (латунь, сталь, нейзильбер) — ключ не погнётся и не лопнет в морозы.</p>
+        </div>
+
+        <div class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <div class="text-xs font-extrabold text-amber-500 mb-2">03 / ОЦЕНКА ПО ФОТО</div>
+          <h3 class="text-base font-bold mb-1.5">Цена заранее в чате</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Просто скиньте фото вашего ключа в WhatsApp или Telegram — сразу скажем точную цену и наличие.</p>
+        </div>
+
+        <div class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <div class="text-xs font-extrabold text-amber-500 mb-2">04 / ГАРАНТИЯ</div>
+          <h3 class="text-base font-bold mb-1.5">100% проверка и возврат</h3>
+          <p class="text-sm text-gray-400 leading-relaxed">Если дубликат не подойдёт или будет заедать — бесплатно доработаем за 2 минуты или вернём деньги.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. ЖИВЫЕ ОТЗЫВЫ ИЗ 2ГИС И ЯНДЕКС КАРТ                                 -->
+    <!-- ===================================================================== -->
+    <section id="reviews" class="py-10 md:py-12 border-t border-borderDark/60">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-7">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-bold mb-3">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span>Проверенные отзывы клиентов</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">Что говорят о нас на картах</h2>
+          <p class="text-sm sm:text-base text-gray-400">Реальные оценки жителей Магадана из профилей 2ГИС и Яндекс Карт.</p>
+        </div>
+
+        <!-- Плашки рейтингов 2ГИС и Яндекс Карт -->
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="#" target="_blank" class="js-yandex-link flex items-center gap-3 bg-bgCard border border-borderDark hover:border-[#fc3f1d]/50 rounded-2xl px-4 py-3 transition-all group">
+            <div class="w-9 h-9 rounded-xl bg-[#fc3f1d]/15 text-[#fc3f1d] flex items-center justify-center font-extrabold text-base shrink-0">
+              Я
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <strong class="text-base font-extrabold text-gray-100">4.9 ★</strong>
+                <span class="text-xs font-semibold text-gray-400 group-hover:text-gray-200">Яндекс Карты ↗</span>
+              </div>
+              <span class="block text-xs text-gray-500">На основе 84 оценок</span>
+            </div>
+          </a>
+
+          <a href="#" target="_blank" class="js-twogis-link flex items-center gap-3 bg-bgCard border border-borderDark hover:border-[#19aa1e]/50 rounded-2xl px-4 py-3 transition-all group">
+            <div class="w-9 h-9 rounded-xl bg-[#19aa1e]/15 text-[#22c55e] flex items-center justify-center font-extrabold text-xs shrink-0">
+              2ГИС
+            </div>
+            <div>
+              <div class="flex items-center gap-1.5">
+                <strong class="text-base font-extrabold text-gray-100">4.9 ★</strong>
+                <span class="text-xs font-semibold text-gray-400 group-hover:text-gray-200">2ГИС ↗</span>
+              </div>
+              <span class="block text-xs text-gray-500">На основе 62 оценок</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Панель фильтров и кнопка официального виджета Яндекс Карт -->
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+        <div class="inline-flex p-1 rounded-xl bg-bgCard border border-borderDark gap-1">
+          <button type="button" data-filter="all" class="rev-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-amber-500 text-bgMain transition-all cursor-pointer">
+            Все отзывы (6)
+          </button>
+          <button type="button" data-filter="yandex" class="rev-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-gray-300 hover:bg-bgCardHover transition-all cursor-pointer">
+            Яндекс Карты
+          </button>
+          <button type="button" data-filter="2gis" class="rev-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-gray-300 hover:bg-bgCardHover transition-all cursor-pointer">
+            2ГИС
+          </button>
+        </div>
+
+        <button type="button" id="toggleYandexIframe" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-bgCard border border-borderDark hover:border-amber-500/50 text-gray-200 transition-all cursor-pointer">
+          <span>🗺️</span>
+          <span id="toggleIframeLabel">Виджет Яндекс Карт (iframe)</span>
+        </button>
+      </div>
+
+      <!-- Раскрывающийся контейнер официального iframe-виджета Яндекс Карт -->
+      <div id="yandexWidgetBox" class="hidden mb-6 bg-bgCard border border-borderDark rounded-2xl p-4 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 pb-3 border-b border-borderDark">
+          <div>
+            <strong class="text-sm sm:text-base font-bold text-gray-100">Официальная лента отзывов Яндекс Карт</strong>
+            <p class="text-xs text-gray-400">Автоматическая синхронизация с карточкой организации в реальном времени</p>
+          </div>
+          <a href="#" target="_blank" class="js-yandex-link text-xs font-bold text-amber-400 hover:text-amber-300">
+            Открыть карточку в Яндексе ↗
+          </a>
+        </div>
+        <div id="yandexIframeMount" class="w-full flex justify-center"></div>
+      </div>
+
+      <!-- Сетка отзывов -->
+      <div id="reviewsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+
+      <!-- Кнопка оставить отзыв -->
+      <div class="mt-6 bg-bgCard/70 border border-borderDark rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs sm:text-sm text-gray-400 text-center sm:text-left">
+          Уже делали у нас дубликат ключа? Будем благодарны за пару слов на карте!
+        </p>
+        <div class="flex flex-wrap justify-center gap-2.5 shrink-0">
+          <a href="#" target="_blank" class="js-yandex-link inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-[#fc3f1d]/15 text-[#ff6b52] border border-[#fc3f1d]/30 hover:bg-[#fc3f1d]/25 transition-all">
+            Оставить отзыв в Яндексе
+          </a>
+          <a href="#" target="_blank" class="js-twogis-link inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-[#19aa1e]/15 text-[#4ade80] border border-[#19aa1e]/30 hover:bg-[#19aa1e]/25 transition-all">
+            Оставить отзыв в 2ГИС
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. ЧАСТЫЕ ВОПРОСЫ (FAQ АККОРДЕОН)                                     -->
+    <!-- ===================================================================== -->
+    <section id="faq" class="py-10 md:py-12 border-t border-borderDark/60">
+      <div class="mb-7">
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">Частые вопросы</h2>
+        <p class="text-sm sm:text-base text-gray-400">Ответы на популярные вопросы перед приездом в мастерскую.</p>
+      </div>
+
+      <div class="grid gap-3">
+        <details open class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <summary class="font-bold text-base cursor-pointer list-none flex items-center justify-between gap-4">
+            <span>Можно ли узнать точную цену по фото до приезда в мастерскую?</span>
+          </summary>
+          <p class="mt-3 text-sm text-gray-400 leading-relaxed">
+            Да, просто сфотографируйте ключ с двух сторон и отправьте в WhatsApp или Telegram. За пару минут ответим по точной стоимости и наличию заготовки в ближайшей точке.
+          </p>
+        </details>
+
+        <details class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <summary class="font-bold text-base cursor-pointer list-none flex items-center justify-between gap-4">
+            <span>Делаете ли вы дубликат, если оригинальный ключ погнут или изношен?</span>
+          </summary>
+          <p class="mt-3 text-sm text-gray-400 leading-relaxed">
+            В 95% случаев — да. Мастер выставит профиль на калиброванном станке так, чтобы новый дубликат получился ровным и открывал замок лучше старого.
+          </p>
+        </details>
+
+        <details class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <summary class="font-bold text-base cursor-pointer list-none flex items-center justify-between gap-4">
+            <span>Сколько времени занимает изготовление и прошивка автоключа с чипом?</span>
+          </summary>
+          <p class="mt-3 text-sm text-gray-400 leading-relaxed">
+            Нарезка лезвия и копирование чипа иммобилайзера обычно занимают от 15 до 30 минут в зависимости от марки и года выпуска автомобиля.
+          </p>
+        </details>
+
+        <details class="bg-bgCard border border-borderDark rounded-2xl p-5">
+          <summary class="font-bold text-base cursor-pointer list-none flex items-center justify-between gap-4">
+            <span>Что делать, если дубликат ключа не подойдёт к замку?</span>
+          </summary>
+          <p class="mt-3 text-sm text-gray-400 leading-relaxed">
+            На все работы действует 100% гарантия. Если ключ туго поворачивается в исправном замке, мастер бесплатно подгонит его на станке за 2 минуты или вернёт полную сумму.
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. ВСЕ АДРЕСА МАСТЕРСКИХ И КОНТАКТЫ + ОЦЕНКА ПО ФОТО                  -->
+    <!-- ===================================================================== -->
+    <section id="contacts" class="py-10 md:py-12 border-t border-borderDark/60">
+      <div class="bg-gradient-to-br from-[#161b26] to-[#10131a] border border-borderDark rounded-3xl p-6 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-400 text-xs font-bold mb-3">
+            <span>📍 <span id="branchesCountBadge">3 мастерские в г. Магадан</span></span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">Наши мастерские и контакты</h2>
+          <p class="text-sm sm:text-base text-gray-400 mb-6">Работаем без очередей — выбирайте ближайший адрес, сделаем дубликат за 5 минут при вас.</p>
+
+          <!-- Динамические карточки всех адресов из CONFIG.addresses -->
+          <div id="contactAddressesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-6"></div>
+
+          <!-- Единый телефон и мессенджеры -->
+          <div class="bg-bgMain/80 border border-borderDark rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="block text-xs text-gray-400 uppercase tracking-wider mb-0.5">Единый телефон и запись в мессенджерах</span>
+              <strong class="text-lg sm:text-xl font-extrabold">
+                <a href="tel:+79990000000" class="text-amber-400 hover:text-amber-300 transition-colors js-phone-link js-phone-text">+7 (999) 000-00-00</a>
+              </strong>
+            </div>
+
+            <div class="flex flex-wrap gap-2.5">
+              <a href="#" target="_blank" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-[#25d366]/15 text-[#4ade80] border border-[#25d366]/35 hover:bg-[#25d366]/25 transition-all js-wa-link">
+                WhatsApp
+              </a>
+              <a href="#" target="_blank" class="inline-flex items-center justify-center px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm bg-[#2aabee]/15 text-[#38bdf8] border border-[#2aabee]/35 hover:bg-[#2aabee]/25 transition-all js-tg-link">
+                Telegram
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Карточка оценки по фото -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div class="bg-amber-500/10 border border-amber-500/25 rounded-2xl p-6">
+            <h3 class="text-lg sm:text-xl font-extrabold text-amber-400 mb-2.5">📸 Узнать цену по фото за 2 минуты</h3>
+            <p class="text-sm text-gray-300 leading-relaxed mb-5">
+              Не тратьте время на дорогу, если ключ редкий. Сфоткайте ключ на телефон и отправьте нам — мастер сразу проверит наличие заготовки в ближайшей мастерской и назовёт точную сумму.
+            </p>
+            <a href="#" target="_blank" id="photoSendBtn" class="w-full inline-flex items-center justify-center px-5 py-3.5 rounded-xl font-bold text-sm bg-amber-500 text-bgMain hover:bg-amber-400 shadow-[0_8px_24px_rgba(245,158,11,0.2)] active:scale-[0.98] transition-all">
+              Отправить фото ключа в WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- 8. ЧЁРНЫЙ ЮРИДИЧЕСКИЙ ПОДВАЛ (FOOTER) СО ВСЕМИ АДРЕСАМИ И ИП           -->
+  <!-- ======================================================================= -->
+  <footer class="site-footer w-full bg-[#030406] border-t border-[#141820] mt-6 pt-8 pb-8 text-gray-500">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      
+      <!-- Блок 1: Все адреса мастерских в самом нижнем чёрном подвале -->
+      <div class="pb-6 border-b border-[#11141c]">
+        <div class="flex items-center justify-between gap-2 mb-3.5">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400">
+            Адреса всех мастерских (<span class="js-city">г. Магадан</span>)
+          </span>
+          <a href="tel:+79990000000" class="text-xs font-bold text-gray-300 hover:text-amber-400 transition-colors js-phone-link js-phone-text">
+            +7 (999) 000-00-00
+          </a>
+        </div>
+
+        <div id="footerAddressesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+      </div>
+
+      <!-- Блок 2: Полные реквизиты ИП + кнопка копирования -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 py-5 border-b border-[#11141c]">
+        <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs">
+          <span class="font-bold text-gray-300 js-ip-name">ИП Иванов Алексей Сергеевич</span>
+          <span class="text-[#1f2430]">•</span>
+          <span>ИНН <span class="font-mono text-gray-400 js-inn">490912345678</span></span>
+          <span class="text-[#1f2430]">•</span>
+          <span>ОГРНИП <span class="font-mono text-gray-400 js-ogrnip">321491000012345</span></span>
+          <span class="text-[#1f2430] hidden sm:inline">•</span>
+          <span class="text-gray-500">Юр. адрес: <span class="js-legal-address text-gray-400">г. Магадан, ул. Ленина, д. 1</span></span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <button type="button" id="copyRequisitesBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-[#090b10] border border-[#191d28] hover:border-amber-500/40 text-gray-400 hover:text-gray-200 transition-all cursor-pointer">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+            </svg>
+            <span id="copyRequisitesLabel">Скопировать реквизиты</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Блок 3: Дисклеймер оферты, копирайт и ссылки на документы -->
+      <div class="pt-4 flex flex-col md:flex-row md:items-center justify-between gap-3 text-[11px] text-gray-600">
+        <div class="space-y-1 max-w-3xl">
+          <p class="leading-relaxed">
+            Информация на сайте носит справочный характер и не является публичной офертой (ч. 2 ст. 437 ГК РФ). Точная стоимость определяется мастером после осмотра ключа или фото.
+          </p>
+          <p class="text-gray-500">
+            © <span id="currentYear">2026</span> <span class="js-shop-name text-gray-400 font-medium">Мастер Ключ</span> · <span class="js-city">г. Магадан</span> · Все права защищены
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 shrink-0 text-gray-500">
+          <button type="button" data-modal="privacyModal" class="open-legal-modal hover:text-gray-300 underline decoration-[#222733] underline-offset-4 transition-colors cursor-pointer">
+            Политика конфиденциальности (152-ФЗ)
+          </button>
+          <button type="button" data-modal="warrantyModal" class="open-legal-modal hover:text-gray-300 underline decoration-[#222733] underline-offset-4 transition-colors cursor-pointer">
+            Условия гарантии
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- МОДАЛЬНЫЕ ОКНА ДЛЯ ПОЛИТИКИ КОНФИДЕНЦИАЛЬНОСТИ (152-ФЗ) И ГАРАНТИИ      -->
+  <!-- ======================================================================= -->
+  <div id="privacyModal" class="legal-modal hidden fixed inset-0 z-[100] bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-[#080a0e] border border-[#1a1f2b] rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-[#161a24]">
+        <h3 class="text-base sm:text-lg font-extrabold text-gray-100">Политика конфиденциальности и обработка данных (152-ФЗ)</h3>
+        <button type="button" class="close-legal-modal w-8 h-8 rounded-lg bg-[#0e1118] border border-[#1d2230] text-gray-400 hover:text-white flex items-center justify-center text-lg cursor-pointer">×</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-3 text-xs sm:text-sm text-gray-400 leading-relaxed">
+        <p><strong class="text-gray-200">1. Общие положения.</strong> Настоящая Политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» и определяет порядок обработки данных, осуществляемой <span class="js-ip-name font-semibold text-amber-400">ИП Иванов Алексей Сергеевич</span> (ИНН <span class="js-inn">490912345678</span>, ОГРНИП <span class="js-ogrnip">321491000012345</span>).</p>
+        <p><strong class="text-gray-200">2. Какие данные обрабатываются.</strong> При обращении клиента по телефону, через мессенджеры WhatsApp / Telegram или при отправке фотографии ключа для оценки стоимости мастерская получает только те сведения, которые пользователь добровольно сообщает для расчёта стоимости и связи (номер телефона, имя в мессенджере, фото профиля ключа).</p>
+        <p><strong class="text-gray-200">3. Цели обработки.</strong> Идентификация обращения, консультация по наличию заготовок, расчёт точной стоимости и сроков изготовления дубликата ключа, а также исполнение гарантийных обязательств.</p>
+        <p><strong class="text-gray-200">4. Защита и передача данных.</strong> Оператор не передаёт персональные данные третьим лицам, за исключением случаев, прямо предусмотренных законодательством РФ. Переписка и фотографии ключей используются исключительно для выполнения заказа клиента.</p>
+        <p><strong class="text-gray-200">5. Контакты оператора.</strong> Адрес: <span class="js-legal-address">г. Магадан, ул. Ленина, д. 1</span>. Телефон для связи: <span class="js-phone-text">+7 (999) 000-00-00</span>.</p>
+      </div>
+      <div class="px-6 py-3.5 border-t border-[#161a24] flex justify-end">
+        <button type="button" class="close-legal-modal px-5 py-2 rounded-xl bg-amber-500 text-bgMain font-bold text-xs sm:text-sm hover:bg-amber-400 transition-colors cursor-pointer">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="warrantyModal" class="legal-modal hidden fixed inset-0 z-[100] bg-black/85 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-[#080a0e] border border-[#1a1f2b] rounded-2xl max-w-xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-[#161a24]">
+        <h3 class="text-base sm:text-lg font-extrabold text-gray-100">Условия гарантии мастерской</h3>
+        <button type="button" class="close-legal-modal w-8 h-8 rounded-lg bg-[#0e1118] border border-[#1d2230] text-gray-400 hover:text-white flex items-center justify-center text-lg cursor-pointer">×</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-3 text-xs sm:text-sm text-gray-400 leading-relaxed">
+        <p><strong class="text-gray-200">1. Гарантия точной нарезки.</strong> На все изготовленные в мастерской дубликаты квартирных, гаражных, сейфовых и автомобильных ключей действует гарантия корректной работы в исправном замке.</p>
+        <p><strong class="text-gray-200">2. Бесплатная подгонка или возврат.</strong> Если дубликат ключа туго поворачивается или не открывает исправный замок, мастер бесплатно выполнит доработку на станке за 2–3 минуты либо вернёт полную стоимость услуги.</p>
+        <p><strong class="text-gray-200">3. Чип-ключи и электроника.</strong> На программирование чипов иммобилайзера и пультов для ворот/шлагбаумов предоставляется гарантия 6 месяцев при отсутствии механических повреждений и попадания влаги.</p>
+        <p><strong class="text-gray-200">4. Исключения.</strong> Гарантия не распространяется на случаи износа или поломки самого замочного механизма у заказчика, а также на дубликаты, изготовленные по сильно деформированному или сломанному оригиналу (о чём мастер предупреждает заранее).</p>
+      </div>
+      <div class="px-6 py-3.5 border-t border-[#161a24] flex justify-end">
+        <button type="button" class="close-legal-modal px-5 py-2 rounded-xl bg-amber-500 text-bgMain font-bold text-xs sm:text-sm hover:bg-amber-400 transition-colors cursor-pointer">Закрыть</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 9. НИЖНЯЯ ФИКСИРОВАННАЯ ПАНЕЛЬ ДЛЯ СМАРТФОНОВ (<= 600px)                -->
+  <!-- ======================================================================= -->
+  <div class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-bgCard/95 backdrop-blur-md border-t border-borderDark px-3 py-2.5 flex gap-2">
+    <a href="tel:+79990000000" class="flex-1 inline-flex items-center justify-center py-3 px-2 rounded-xl font-bold text-xs bg-amber-500 text-bgMain js-phone-link">
+      Позвонить
+    </a>
+    <a href="#" target="_blank" class="flex-1 inline-flex items-center justify-center py-3 px-2 rounded-xl font-bold text-xs bg-[#25d366]/15 text-[#4ade80] border border-[#25d366]/35 js-wa-link">
+      WhatsApp
+    </a>
+    <a href="#" target="_blank" class="flex-1 inline-flex items-center justify-center py-3 px-2 rounded-xl font-bold text-xs bg-[#2aabee]/15 text-[#38bdf8] border border-[#2aabee]/35 js-tg-link">
+      Telegram
+    </a>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 10. БЫСТРЫЕ НАСТРОЙКИ МАСТЕРСКОЙ (МЕНЯЙ ТОЛЬКО ЭТОТ БЛОК ПОД КЛИЕНТА)
+    // =========================================================================
+    const CONFIG = {
+      shopName: "Мастер Ключ",                             // Название мастерской или имя мастера
+      city: "г. Магадан",                                   // Город
+      hours: "Ежедневно 10:00 – 20:00",                     // Общий график работы в шапке
+      phoneDisplay: "+7 (999) 000-00-00",                   // Телефон красиво (как видно на сайте)
+      phoneRaw: "+79990000000",                             // Телефон для звонка (без пробелов и скобок)
+      whatsappNumber: "79990000000",                        // Номер WhatsApp (только цифры, начиная с 7)
+      telegramUsername: "",                                 // Ник в Telegram без @ (если нет, оставь пустым "")
+      twogisUrl: "https://2gis.ru/magadan",                 // Общая ссылка на карточку фирмы в 2ГИС
+      yandexMapsUrl: "https://yandex.ru/maps/79/magadan/",  // Общая ссылка на карточку фирмы в Яндекс Картах
+      yandexOrgId: "",                                      // ID организации в Яндекс Картах (цифры из ссылки, например "1084729104") для живого iframe-виджета
+
+      // ВСЕ АДРЕСА ТОЧЕК МАСТЕРСКОЙ (выводятся и в блоке контактов, и в чёрном подвале)
+      addresses: [
+        {
+          title: "Точка №1 · Центр (ориентир ТЦ)",
+          address: "г. Магадан, ул. Ленина, 1",
+          hours: "Ежедневно: 10:00 – 20:00",
+          mapUrl: "https://2gis.ru/magadan/search/ул.%20Ленина%2C%201"
+        },
+        {
+          title: "Точка №2 · Авторынок / Пролетарская",
+          address: "г. Магадан, ул. Пролетарская, 43",
+          hours: "Пн–Сб: 10:00 – 19:00, Вс: 11:00 – 18:00",
+          mapUrl: "https://2gis.ru/magadan/search/ул.%20Пролетарская%2C%2043"
+        },
+        {
+          title: "Точка №3 · Карла Маркса",
+          address: "г. Магадан, пр-т Карла Маркса, 38",
+          hours: "Ежедневно: 10:00 – 20:00",
+          mapUrl: "https://2gis.ru/magadan/search/пр-т%20Карла%20Маркса%2C%2038"
+        }
+      ],
+
+      // Юридические реквизиты ИП (подставляются в чёрный подвал и политику 152-ФЗ)
+      ipName: "ИП Иванов Алексей Сергеевич",                // ФИО индивидуального предпринимателя или ООО
+      inn: "490912345678",                                  // ИНН (код региона 49 — Магаданская область)
+      ogrnip: "321491000012345",                            // ОГРНИП / ОГРН
+      legalAddress: "г. Магадан, ул. Ленина, д. 1"          // Юридический адрес ИП
+    };
+
+    // База живых отзывов клиентов из 2ГИС и Яндекс Карт (Магадан)
+    const REVIEWS = [
+      {
+        author: "Дмитрий В.",
+        source: "yandex",
+        sourceName: "Яндекс Карты",
+        date: "3 дня назад",
+        text: "Делал дубликат выкидного автоключа с чипом на Toyota Land Cruiser Prado. Нарезали и прописали за 20 минут прямо при мне, машина заводится с пол-оборота. Цена в два раза ниже, чем просили в автосервисе.",
+        reply: "Дмитрий, спасибо за отзыв! Обращайтесь, всегда рады помочь."
+      },
+      {
+        author: "Елена К.",
+        source: "2gis",
+        sourceName: "2ГИС",
+        date: "неделю назад",
+        text: "Забегала сделать три квартирных ключа и две таблетки от домофона. Всё заняло буквально 4 минуты. Вечером проверила — все ключи открывают замок мягко, ничего не закусывает.",
+        reply: "Елена, благодарим за высокую оценку! Стараемся работать быстро и точно."
+      },
+      {
+        author: "Артём Соколов",
+        source: "yandex",
+        sourceName: "Яндекс Карты",
+        date: "2 недели назад",
+        text: "Заранее скинул фото старого гаражного ключа в WhatsApp, мастер сразу написал цену и подтвердил, что заготовка есть в наличии. Приехал — за 5 минут сделали, замок открывается лучше, чем родным.",
+        reply: "Артём, спасибо! Оценка по фото экономит время — рады, что всё подошло идеально."
+      },
+      {
+        author: "Игорь М.",
+        source: "2gis",
+        sourceName: "2ГИС",
+        date: "3 недели назад",
+        text: "Поменяли треснувший корпус на ключе от Honda и поставили свежую батарейку. Сделали аккуратно, кнопки нажимаются чётко, заодно прошили дополнительный брелок для шлагбаума во двор.",
+        reply: "Игорь, спасибо за доверие! Пользуйтесь с удовольствием."
+      },
+      {
+        author: "Наталья П.",
+        source: "yandex",
+        sourceName: "Яндекс Карты",
+        date: "месяц назад",
+        text: "Очень выручили! Сломался пополам ключ от почтового ящика и кладовки, думала придётся высверливать личинку. Мастер сложил две половинки и сделал точный дубликат за 7 минут.",
+        reply: "Наталья, рады были выручить в непростой ситуации!"
+      },
+      {
+        author: "Сергей Т.",
+        source: "2gis",
+        sourceName: "2ГИС",
+        date: "месяц назад",
+        text: "Делал здесь чип для автозапуска StarLine на Nissan X-Trail. Всё чётко, без лишних разговоров и навязывания. Дали гарантию, проверили на месте у машины.",
+        reply: "Сергей, благодарим за отзыв! Ровных дорог и тёплой зимы."
+      }
+    ];
+
+    // =========================================================================
+    // АВТОПОДСТАНОВКА ДАННЫХ ИЗ CONFIG
+    // =========================================================================
+    document.querySelectorAll(".js-shop-name").forEach(el => el.textContent = CONFIG.shopName);
+    document.querySelectorAll(".js-city").forEach(el => el.textContent = CONFIG.city);
+    document.querySelectorAll(".js-hours").forEach(el => el.textContent = CONFIG.hours);
+    document.querySelectorAll(".js-phone-text").forEach(el => el.textContent = CONFIG.phoneDisplay);
+    document.querySelectorAll(".js-phone-link").forEach(el => el.href = "tel:" + CONFIG.phoneRaw);
+    document.querySelectorAll(".js-twogis-link").forEach(el => el.href = CONFIG.twogisUrl);
+    document.querySelectorAll(".js-yandex-link").forEach(el => el.href = CONFIG.yandexMapsUrl);
+    document.querySelectorAll(".js-ip-name").forEach(el => el.textContent = CONFIG.ipName);
+    document.querySelectorAll(".js-inn").forEach(el => el.textContent = CONFIG.inn);
+    document.querySelectorAll(".js-ogrnip").forEach(el => el.textContent = CONFIG.ogrnip);
+    document.querySelectorAll(".js-legal-address").forEach(el => el.textContent = CONFIG.legalAddress);
+
+    const defaultText = encodeURIComponent("Здравствуйте! Пишу с вашего сайта по поводу изготовления ключей.");
+    const waBase = `https://wa.me/${CONFIG.whatsappNumber}?text=${defaultText}`;
+    const tgBase = CONFIG.telegramUsername 
+      ? `https://t.me/${CONFIG.telegramUsername}` 
+      : `https://t.me/+${CONFIG.whatsappNumber}`;
+
+    document.querySelectorAll(".js-wa-link").forEach(el => el.href = waBase);
+    document.querySelectorAll(".js-tg-link").forEach(el => el.href = tgBase);
+
+    const photoText = encodeURIComponent("Здравствуйте! Хочу узнать стоимость изготовления ключа по фото:");
+    document.getElementById("photoSendBtn").href = `https://wa.me/${CONFIG.whatsappNumber}?text=${photoText}`;
+
+    // Ссылки для каждой карточки прайса
+    document.querySelectorAll(".js-service-wa").forEach(link => {
+      const srv = link.dataset.service || "Изготовление ключа";
+      const text = encodeURIComponent(`Здравствуйте! Интересует услуга: ${srv}. Подскажите по наличию и времени?`);
+      link.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${text}`;
+    });
+
+    // =========================================================================
+    // РЕНДЕР ВСЕХ АДРЕСОВ В БЛОКЕ КОНТАКТОВ И В ЧЁРНОМ ПОДВАЛЕ (FOOTER)
+    // =========================================================================
+    function renderAllAddresses() {
+      const branches = Array.isArray(CONFIG.addresses) ? CONFIG.addresses : [];
+      const countBadge = document.getElementById("branchesCountBadge");
+      const contactList = document.getElementById("contactAddressesList");
+      const footerGrid = document.getElementById("footerAddressesGrid");
+
+      if (countBadge) {
+        const count = branches.length;
+        const word = count === 1 ? "мастерская" : (count >= 2 && count <= 4 ? "мастерские" : "мастерских");
+        countBadge.textContent = `${count} ${word} в ${CONFIG.city}`;
+      }
+
+      if (contactList) {
+        contactList.innerHTML = branches.map(branch => {
+          const branchWa = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(`Здравствуйте! Подскажите, работает ли сейчас мастерская по адресу: ${branch.address}?`)}`;
+          return `
+            <div class="bg-bgMain/90 border border-borderDark hover:border-amber-500/45 rounded-2xl p-4 sm:p-5 flex flex-col justify-between gap-3 transition-all">
+              <div>
+                <span class="inline-block text-[11px] font-bold text-amber-400 bg-amber-500/10 px-2.5 py-0.5 rounded-md mb-2">
+                  ${branch.title}
+                </span>
+                <strong class="block text-base font-extrabold text-gray-100 leading-snug mb-1.5">
+                  ${branch.address}
+                </strong>
+                <span class="block text-xs text-gray-400">
+                  🕒 ${branch.hours}
+                </span>
+              </div>
+              <div class="pt-3 border-t border-borderDark/80 flex flex-wrap items-center justify-between gap-2">
+                <a href="${branch.mapUrl || CONFIG.twogisUrl}" target="_blank" class="inline-flex items-center gap-1 text-xs font-bold text-amber-400 hover:text-amber-300 transition-colors">
+                  <span>Открыть на карте</span>
+                  <span>↗</span>
+                </a>
+                <a href="${branchWa}" target="_blank" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-[#25d366]/10 text-[#4ade80] border border-[#25d366]/25 hover:bg-[#25d366]/20 transition-colors">
+                  Написать на эту точку
+                </a>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      if (footerGrid) {
+        footerGrid.innerHTML = branches.map(branch => `
+          <div class="bg-[#07090d] border border-[#121620] rounded-xl px-3.5 py-2.5 flex items-start justify-between gap-2.5">
+            <div>
+              <span class="block text-[11px] font-bold text-gray-300 leading-tight mb-0.5">${branch.title}</span>
+              <span class="block text-xs text-gray-400">${branch.address}</span>
+              <span class="block text-[11px] text-gray-600 mt-0.5">${branch.hours}</span>
+            </div>
+            <a href="${branch.mapUrl || CONFIG.twogisUrl}" target="_blank" class="shrink-0 text-[11px] font-semibold text-amber-500/85 hover:text-amber-400 transition-colors mt-0.5">
+              Карта ↗
+            </a>
+          </div>
+        `).join("");
+      }
+    }
+
+    renderAllAddresses();
+
+    // =========================================================================
+    // ЛОГИКА ИНТЕРАКТИВНОГО КАЛЬКУЛЯТОРА
+    // =========================================================================
+    let selectedName = "Квартирный ключ";
+    let selectedPrice = 350;
+    let selectedTime = "5 минут";
+    let qty = 1;
+
+    const resPriceEl = document.getElementById("resPrice");
+    const resTimeEl = document.getElementById("resTime");
+    const qtyValEl = document.getElementById("qtyVal");
+    const calcOrderBtn = document.getElementById("calcOrderBtn");
+
+    function updateCalc() {
+      const total = selectedPrice * qty;
+      resPriceEl.textContent = `от ${total.toLocaleString("ru-RU")} ₽`;
+      resTimeEl.textContent = selectedTime;
+      qtyValEl.textContent = qty;
+
+      const msg = encodeURIComponent(
+        `Здравствуйте! Посчитал на сайте: ${selectedName} (${qty} шт.), ориентировочно от ${total} ₽. Подскажите, можно подъехать сделать?`
+      );
+      calcOrderBtn.href = `https://wa.me/${CONFIG.whatsappNumber}?text=${msg}`;
+    }
+
+    document.querySelectorAll(".calc-opt").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".calc-opt").forEach(b => {
+          b.classList.remove("border-amber-500", "bg-amber-500/10");
+          b.classList.add("border-borderDark", "bg-bgMain");
+        });
+        btn.classList.remove("border-borderDark", "bg-bgMain");
+        btn.classList.add("border-amber-500", "bg-amber-500/10");
+
+        selectedName = btn.dataset.name;
+        selectedPrice = Number(btn.dataset.price);
+        selectedTime = btn.dataset.time;
+        updateCalc();
+      });
+    });
+
+    document.getElementById("qtyMinus").addEventListener("click", () => {
+      if (qty > 1) {
+        qty--;
+        updateCalc();
+      }
+    });
+
+    document.getElementById("qtyPlus").addEventListener("click", () => {
+      if (qty < 50) {
+        qty++;
+        updateCalc();
+      }
+    });
+
+    updateCalc();
+
+    // =========================================================================
+    // ЛОГИКА ЖИВЫХ ОТЗЫВОВ (2ГИС + ЯНДЕКС КАРТЫ) И ОФИЦИАЛЬНОГО ВИДЖЕТА
+    // =========================================================================
+    const reviewsGrid = document.getElementById("reviewsGrid");
+
+    function renderReviews(filter = "all") {
+      const filtered = filter === "all"
+        ? REVIEWS
+        : REVIEWS.filter(item => item.source === filter);
+
+      reviewsGrid.innerHTML = filtered.map(rev => {
+        const isYandex = rev.source === "yandex";
+        const badgeClasses = isYandex
+          ? "bg-[#fc3f1d]/15 text-[#ff6b52] border-[#fc3f1d]/30"
+          : "bg-[#19aa1e]/15 text-[#4ade80] border-[#19aa1e]/30";
+        const dotColor = isYandex ? "bg-[#fc3f1d]" : "bg-[#19aa1e]";
+        const sourceUrl = isYandex ? CONFIG.yandexMapsUrl : CONFIG.twogisUrl;
+        const initials = rev.author.slice(0, 1).toUpperCase();
+
+        return `
+          <article class="bg-bgCard border border-borderDark hover:border-amber-500/35 rounded-2xl p-5 sm:p-6 flex flex-col justify-between transition-all">
+            <div>
+              <div class="flex items-start justify-between gap-3 mb-3.5">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-bgMain border border-borderDark flex items-center justify-center font-extrabold text-amber-400 text-sm shrink-0">
+                    ${initials}
+                  </div>
+                  <div>
+                    <strong class="block text-sm font-bold text-gray-100 leading-tight">${rev.author}</strong>
+                    <span class="inline-flex items-center gap-1 text-[11px] text-emerald-400 font-medium mt-0.5">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                      Подтверждённый клиент
+                    </span>
+                  </div>
+                </div>
+
+                <a href="${sourceUrl}" target="_blank" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[11px] font-bold shrink-0 ${badgeClasses}">
+                  <span class="w-1.5 h-1.5 rounded-full ${dotColor}"></span>
+                  ${rev.sourceName}
+                </a>
+              </div>
+
+              <div class="flex items-center justify-between text-xs mb-3">
+                <div class="text-amber-400 tracking-wider text-sm" aria-label="Оценка 5 из 5">★★★★★</div>
+                <span class="text-gray-500">${rev.date}</span>
+              </div>
+
+              <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                «${rev.text}»
+              </p>
+            </div>
+
+            <div class="bg-bgMain/80 border-l-2 border-amber-500 rounded-r-xl p-3 text-xs text-gray-400">
+              <strong class="block text-gray-200 font-semibold mb-0.5">Ответ мастерской:</strong>
+              <span>${rev.reply}</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    document.querySelectorAll(".rev-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        document.querySelectorAll(".rev-tab").forEach(t => {
+          t.classList.remove("bg-amber-500", "text-bgMain");
+          t.classList.add("text-gray-300", "hover:bg-bgCardHover");
+        });
+        tab.classList.remove("text-gray-300", "hover:bg-bgCardHover");
+        tab.classList.add("bg-amber-500", "text-bgMain");
+
+        renderReviews(tab.dataset.filter);
+      });
+    });
+
+    const toggleYandexBtn = document.getElementById("toggleYandexIframe");
+    const yandexWidgetBox = document.getElementById("yandexWidgetBox");
+    const yandexIframeMount = document.getElementById("yandexIframeMount");
+    const toggleIframeLabel = document.getElementById("toggleIframeLabel");
+    let widgetOpen = false;
+
+    toggleYandexBtn.addEventListener("click", () => {
+      widgetOpen = !widgetOpen;
+      if (widgetOpen) {
+        yandexWidgetBox.classList.remove("hidden");
+        toggleIframeLabel.textContent = "Скрыть iframe-виджет";
+        toggleYandexBtn.classList.add("border-amber-500", "text-amber-400");
+
+        if (CONFIG.yandexOrgId && CONFIG.yandexOrgId.trim() !== "") {
+          yandexIframeMount.innerHTML = `
+            <div style="width:100%;max-width:760px;height:600px;overflow:hidden;position:relative;border-radius:14px;">
+              <iframe 
+                style="width:100%;height:100%;border:1px solid #232a38;border-radius:14px;box-sizing:border-box;" 
+                src="https://yandex.ru/maps-reviews-widget/${encodeURIComponent(CONFIG.yandexOrgId.trim())}?comments">
+              </iframe>
+            </div>
+          `;
+        } else {
+          yandexIframeMount.innerHTML = `
+            <div class="w-full bg-bgMain border border-dashed border-amber-500/40 rounded-xl p-6 text-center max-w-xl">
+              <strong class="block text-base font-bold text-amber-400 mb-2">Режим демонстрации виджета Яндекс Карт</strong>
+              <p class="text-xs sm:text-sm text-gray-400 leading-relaxed mb-4">
+                Чтобы сюда автоматически подгружалась живая лента отзывов прямо с серверов Яндекса, впишите цифровой ID вашей организации в параметр <code class="text-amber-300 bg-bgCard px-1.5 py-0.5 rounded">yandexOrgId</code> внизу файла <code class="text-amber-300 bg-bgCard px-1.5 py-0.5 rounded">index.html</code>.
+              </p>
+              <a href="${CONFIG.yandexMapsUrl}" target="_blank" class="inline-flex items-center justify-center px-4 py-2 rounded-lg text-xs font-bold bg-[#fc3f1d] text-white hover:opacity-90 transition-opacity">
+                Перейти в Яндекс Карты ↗
+              </a>
+            </div>
+          `;
+        }
+      } else {
+        yandexWidgetBox.classList.add("hidden");
+        toggleIframeLabel.textContent = "Виджет Яндекс Карт (iframe)";
+        toggleYandexBtn.classList.remove("border-amber-500", "text-amber-400");
+      }
+    });
+
+    renderReviews("all");
+
+    // =========================================================================
+    // ЛОГИКА КОПИРОВАНИЯ РЕКВИЗИТОВ И МОДАЛЬНЫХ ОКОН В ПОДВАЛЕ
+    // =========================================================================
+    const copyRequisitesBtn = document.getElementById("copyRequisitesBtn");
+    const copyRequisitesLabel = document.getElementById("copyRequisitesLabel");
+
+    if (copyRequisitesBtn) {
+      copyRequisitesBtn.addEventListener("click", () => {
+        const requisitesText = [
+          CONFIG.ipName,
+          `ИНН: ${CONFIG.inn}`,
+          `ОГРНИП: ${CONFIG.ogrnip}`,
+          `Юр. адрес: ${CONFIG.legalAddress}`,
+          `Тел.: ${CONFIG.phoneDisplay}`
+        ].join("\n");
+
+        const tempTextarea = document.createElement("textarea");
+        tempTextarea.value = requisitesText;
+        tempTextarea.style.position = "fixed";
+        tempTextarea.style.opacity = "0";
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+
+        try {
+          document.execCommand("copy");
+          copyRequisitesLabel.textContent = "Скопировано!";
+          copyRequisitesBtn.classList.add("border-emerald-500", "text-emerald-400");
+          setTimeout(() => {
+            copyRequisitesLabel.textContent = "Скопировать реквизиты";
+            copyRequisitesBtn.classList.remove("border-emerald-500", "text-emerald-400");
+          }, 2200);
+        } catch (err) {
+          copyRequisitesLabel.textContent = "Ошибка копирования";
+        } finally {
+          document.body.removeChild(tempTextarea);
+        }
+      });
+    }
+
+    document.querySelectorAll(".open-legal-modal").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.getAttribute("data-modal");
+        const modal = document.getElementById(targetId);
+        if (modal) modal.classList.remove("hidden");
+      });
+    });
+
+    document.querySelectorAll(".close-legal-modal").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const modal = btn.closest(".legal-modal");
+        if (modal) modal.classList.add("hidden");
+      });
+    });
+
+    document.querySelectorAll(".legal-modal").forEach(modal => {
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.add("hidden");
+      });
+    });
+  </script>
+</body>
+</html>
